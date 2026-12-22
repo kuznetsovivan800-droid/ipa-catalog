@@ -1,5 +1,93 @@
 [
   {
+    "name": "GIGA CHAT",
+    "maskName": "G8AI",
+    "category": "GIGA CHAT",
+    "version": "1.3.1",
+    "versionDate": "2026-05-10",
+    "size": "53 МБ",
+    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/com.gigachat.g8ai.png",
+    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/com.gigachat.g8ai.ipa",
+    "bundleID": "com.gigachat.g8ai"
+  },
+  {
+    "name": "MAX",
+    "maskName": "Teens",
+    "category": "MAX",
+    "version": "1.0.0",
+    "versionDate": "2026-12-14",
+    "size": "38 МБ",
+    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/ru.teens.app.png",
+    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/ru.teens.app.ipa",
+    "bundleID": "ru.teens.app"
+  },
+  {
+    "name": "Okko",
+    "maskName": "Okko",
+    "category": "Okko",
+    "version": "14.4.0",
+    "versionDate": "2026-03-09",
+    "size": "267 МБ",
+    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/okko.png",
+    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/okko.ipa",
+    "bundleID": "okko"
+  },
+  {
+    "name": "RUTUBE",
+    "maskName": "SlicingDices",
+    "category": "RUTUBE",
+    "version": "1.3.0",
+    "versionDate": "2026-09-07",
+    "size": "35 МБ",
+    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/com.slicingdice.game.png",
+    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/com.slicingdice.game.ipa",
+    "bundleID": "com.slicingdice.game"
+  },
+  {
+    "name": "VK Mail",
+    "maskName": "VK Mail: secure email client",
+    "category": "VK",
+    "version": "3.92.0",
+    "versionDate": "2026-07-20",
+    "size": "402 МБ",
+    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/com.vk.mail.png",
+    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/com.vk.mail.ipa",
+    "bundleID": "com.vk.mail"
+  },
+  {
+    "name": "VK Видео",
+    "maskName": "VK Видео－кино, мультики, клипы",
+    "category": "VK",
+    "version": "1.153",
+    "versionDate": "2026-07-20",
+    "size": "127 МБ",
+    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/com.vk.vkvideo.prod.png",
+    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/com.vk.vkvideo.prod.ipa",
+    "bundleID": "com.vk.vkvideo.prod"
+  },
+  {
+    "name": "YooMoney",
+    "maskName": "ЮMoney",
+    "category": "YooMoney",
+    "version": "11.12.0",
+    "versionDate": "2026-03-09",
+    "size": "99 МБ",
+    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/ru.yoo.money.png",
+    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/ru.yoo.money.ipa",
+    "bundleID": "ru.yoo.money"
+  },
+  {
+    "name": "Yota",
+    "maskName": "Yota",
+    "category": "Yota",
+    "version": "13.90",
+    "versionDate": "2026-05-10",
+    "size": "41 МБ",
+    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/ru.yota.app.png",
+    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/ru.yota.app.ipa",
+    "bundleID": "ru.yota.app"
+  },
+  {
     "name": "Альфа Инвестиции",
     "maskName": "Flow invest",
     "category": "Альфа Инвестиции",
@@ -31,6 +119,17 @@
     "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/com.hmsavolainen.Rhub.png",
     "download": "https://ipa.ivankuzdlss.xyz:8445/apps/com.hmsavolainen.Rhub.ipa",
     "bundleID": "com.hmsavolainen.Rhub"
+  },
+  {
+    "name": "ВКонтакте",
+    "maskName": "ВКонтакте: музыка, видео, чат",
+    "category": "VK",
+    "version": "8.183",
+    "versionDate": "2026-07-14",
+    "size": "225 МБ",
+    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/com.vk.vkclient.png",
+    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/com.vk.vkclient.ipa",
+    "bundleID": "com.vk.vkclient"
   },
   {
     "name": "ВТБ Инвестиции",
@@ -75,6 +174,17 @@
     "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/org.airsoft.navigation.png",
     "download": "https://ipa.ivankuzdlss.xyz:8445/apps/org.airsoft.navigation.ipa",
     "bundleID": "org.airsoft.navigation"
+  },
+  {
+    "name": "Дзен",
+    "maskName": "Дзен — новости, статьи, видео",
+    "category": "VK",
+    "version": "26.7.1",
+    "versionDate": "2026-07-20",
+    "size": "114 МБ",
+    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/ru.yandex.mobile.zen.png",
+    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/ru.yandex.mobile.zen.ipa",
+    "bundleID": "ru.yandex.mobile.zen"
   },
   {
     "name": "Дом.РФ Банк",
@@ -143,6 +253,17 @@
     "bundleID": "com.alena.bistro"
   },
   {
+    "name": "Маруся",
+    "maskName": "Маруся — голосовой помощник",
+    "category": "VK",
+    "version": "1.81.0",
+    "versionDate": "2026-07-20",
+    "size": "61 МБ",
+    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/ru.mail.electroscope.png",
+    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/ru.mail.electroscope.ipa",
+    "bundleID": "ru.mail.electroscope"
+  },
+  {
     "name": "МКБ Банк",
     "maskName": "Metric",
     "category": "МКБ Банк",
@@ -174,6 +295,28 @@
     "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/com.kozunpartners.nightcode.png",
     "download": "https://ipa.ivankuzdlss.xyz:8445/apps/com.kozunpartners.nightcode.ipa",
     "bundleID": "com.kozunpartners.nightcode"
+  },
+  {
+    "name": "Одноклассники",
+    "maskName": "Одноклассники: Социальная сеть",
+    "category": "VK",
+    "version": "11.63.1",
+    "versionDate": "2026-07-20",
+    "size": "174 МБ",
+    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/ru.odnoklassniki.iphone.png",
+    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/ru.odnoklassniki.iphone.ipa",
+    "bundleID": "ru.odnoklassniki.iphone"
+  },
+  {
+    "name": "Почта Mail",
+    "maskName": "Mail: Почта, Облако, Календарь",
+    "category": "VK",
+    "version": "15.92.0",
+    "versionDate": "2026-07-14",
+    "size": "148 МБ",
+    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/ru.mail.mail.png",
+    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/ru.mail.mail.ipa",
+    "bundleID": "ru.mail.mail"
   },
   {
     "name": "ПСБ",
@@ -253,6 +396,17 @@
     "bundleID": "app.work.folio"
   },
   {
+    "name": "СберKids",
+    "maskName": "SpeakaBoo",
+    "category": "СберKids",
+    "version": "2.1",
+    "versionDate": "2026-09-03",
+    "size": "119 МБ",
+    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/app.speakaboo.com.png",
+    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/app.speakaboo.com.ipa",
+    "bundleID": "app.speakaboo.com"
+  },
+  {
     "name": "Сбербанк Онлайн",
     "maskName": "Семейный Онлайн",
     "category": "Сбербанк Онлайн",
@@ -273,17 +427,6 @@
     "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/ru.tele-tie.app.png",
     "download": "https://ipa.ivankuzdlss.xyz:8445/apps/ru.tele-tie.app.ipa",
     "bundleID": "ru.tele-tie.app"
-  },
-  {
-    "name": "СберKids",
-    "maskName": "SpeakaBoo",
-    "category": "СберKids",
-    "version": "2.1",
-    "versionDate": "2026-09-03",
-    "size": "119 МБ",
-    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/app.speakaboo.com.png",
-    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/app.speakaboo.com.ipa",
-    "bundleID": "app.speakaboo.com"
   },
   {
     "name": "Совком Инвестиции",
@@ -374,116 +517,6 @@
     "bundleID": "ru.financeguru43"
   },
   {
-    "name": "GIGA CHAT",
-    "maskName": "G8AI",
-    "category": "GIGA CHAT",
-    "version": "1.3.1",
-    "versionDate": "2026-05-10",
-    "size": "53 МБ",
-    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/com.gigachat.g8ai.png",
-    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/com.gigachat.g8ai.ipa",
-    "bundleID": "com.gigachat.g8ai"
-  },
-  {
-    "name": "Okko",
-    "maskName": "Okko",
-    "category": "Okko",
-    "version": "14.4.0",
-    "versionDate": "2026-03-09",
-    "size": "267 МБ",
-    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/okko.png",
-    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/okko.ipa",
-    "bundleID": "okko"
-  },
-  {
-    "name": "RUTUBE",
-    "maskName": "SlicingDices",
-    "category": "RUTUBE",
-    "version": "1.3.0",
-    "versionDate": "2026-09-07",
-    "size": "35 МБ",
-    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/com.slicingdice.game.png",
-    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/com.slicingdice.game.ipa",
-    "bundleID": "com.slicingdice.game"
-  },
-  {
-    "name": "ВКонтакте",
-    "maskName": "ВКонтакте: музыка, видео, чат",
-    "category": "VK",
-    "version": "8.183",
-    "versionDate": "2026-07-14",
-    "size": "225 МБ",
-    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/com.vk.vkclient.png",
-    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/com.vk.vkclient.ipa",
-    "bundleID": "com.vk.vkclient"
-  },
-  {
-    "name": "Дзен",
-    "maskName": "Дзен — новости, статьи, видео",
-    "category": "VK",
-    "version": "26.7.1",
-    "versionDate": "2026-07-20",
-    "size": "114 МБ",
-    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/ru.yandex.mobile.zen.png",
-    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/ru.yandex.mobile.zen.ipa",
-    "bundleID": "ru.yandex.mobile.zen"
-  },
-  {
-    "name": "Маруся",
-    "maskName": "Маруся — голосовой помощник",
-    "category": "VK",
-    "version": "1.81.0",
-    "versionDate": "2026-07-20",
-    "size": "61 МБ",
-    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/ru.mail.electroscope.png",
-    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/ru.mail.electroscope.ipa",
-    "bundleID": "ru.mail.electroscope"
-  },
-  {
-    "name": "Одноклассники",
-    "maskName": "Одноклассники: Социальная сеть",
-    "category": "VK",
-    "version": "11.63.1",
-    "versionDate": "2026-07-20",
-    "size": "174 МБ",
-    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/ru.odnoklassniki.iphone.png",
-    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/ru.odnoklassniki.iphone.ipa",
-    "bundleID": "ru.odnoklassniki.iphone"
-  },
-  {
-    "name": "Почта Mail",
-    "maskName": "Mail: Почта, Облако, Календарь",
-    "category": "VK",
-    "version": "15.92.0",
-    "versionDate": "2026-07-14",
-    "size": "148 МБ",
-    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/ru.mail.mail.png",
-    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/ru.mail.mail.ipa",
-    "bundleID": "ru.mail.mail"
-  },
-  {
-    "name": "VK Видео",
-    "maskName": "VK Видео－кино, мультики, клипы",
-    "category": "VK",
-    "version": "1.153",
-    "versionDate": "2026-07-20",
-    "size": "127 МБ",
-    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/com.vk.vkvideo.prod.png",
-    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/com.vk.vkvideo.prod.ipa",
-    "bundleID": "com.vk.vkvideo.prod"
-  },
-  {
-    "name": "VK Mail",
-    "maskName": "VK Mail: secure email client",
-    "category": "VK",
-    "version": "3.92.0",
-    "versionDate": "2026-07-20",
-    "size": "402 МБ",
-    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/com.vk.mail.png",
-    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/com.vk.mail.ipa",
-    "bundleID": "com.vk.mail"
-  },
-  {
     "name": "Юла",
     "maskName": "Youla. Buy and sell easily",
     "category": "VK",
@@ -493,27 +526,5 @@
     "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/com.allgoritm.Youla.png",
     "download": "https://ipa.ivankuzdlss.xyz:8445/apps/com.allgoritm.Youla.ipa",
     "bundleID": "com.allgoritm.Youla"
-  },
-  {
-    "name": "YooMoney",
-    "maskName": "ЮMoney",
-    "category": "YooMoney",
-    "version": "11.12.0",
-    "versionDate": "2026-03-09",
-    "size": "99 МБ",
-    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/ru.yoo.money.png",
-    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/ru.yoo.money.ipa",
-    "bundleID": "ru.yoo.money"
-  },
-  {
-    "name": "Yota",
-    "maskName": "Yota",
-    "category": "Yota",
-    "version": "13.90",
-    "versionDate": "2026-05-10",
-    "size": "41 МБ",
-    "icon": "https://ipa.ivankuzdlss.xyz:8445/icons/ru.yota.app.png",
-    "download": "https://ipa.ivankuzdlss.xyz:8445/apps/ru.yota.app.ipa",
-    "bundleID": "ru.yota.app"
   }
 ]
